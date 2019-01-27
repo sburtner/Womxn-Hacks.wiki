@@ -18,6 +18,9 @@ We used the following data sources for our application:
 
 
 ## Conceptual Architecture
+| ![architecture](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/architecture.png) | 
+|:--:| 
+| *The conceptual framework for the application.* |
 
 
 
