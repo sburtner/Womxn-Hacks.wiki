@@ -78,3 +78,9 @@ To get the conversation started, type "Hi **sealegs**!" Example questions includ
 Time for the **live demo**!
 
 ![s e a l e g s](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/googlemini.png)
+
+Video examples:
+
+<center>
+<iframe width="663" height="497" src="https://youtu.be/6hqbm-UH5BU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen> </iframe>
+</center>
