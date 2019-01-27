@@ -81,6 +81,4 @@ Time for the **live demo**!
 
 Video examples:
 
-<center>
-<iframe width="663" height="497" src="https://youtu.be/6hqbm-UH5BU" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen> </iframe>
-</center>
+[![demo1](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/6hqbm-UH5BU)
