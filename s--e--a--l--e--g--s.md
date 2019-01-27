@@ -29,6 +29,7 @@ This application addresses the concern of **safe beach and surf activity** by co
 We used the following data sources for our application:
 - wave height, direction, period and sea surface temperature: [Coastal Data Information Program](https://cdip.ucsd.edu/m/documents/data_access.html)
 - water quality: [County of Santa Barbara](https://countyofsb.org/phd/oceanwatermonitoring/)
+- forecast for wind, rain, tide and swell: [NOAA Wavewatch III](http://polar.ncep.noaa.gov/waves/download.shtml?)
 
 ## Conceptual Architecture
 
@@ -36,7 +37,7 @@ We combine both audio and visual information by using **Google Voice Assistant**
 
 ### Intended Workflow
 
-1. Real-time water conditions are pulled from an RSS feed and stored in Google Cloud. This data gets updated from the sources weekly.
+1. Real-time water conditions are pulled from an RSS feed and stored in Google Cloud. This data generally gets updated from the sources weekly.
 2. A user asks a surfing-related question to our Google Voice Assistant.
 3. The user can also **see** the results of their question using our [map](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10).
 4. A user can interact with the Google Voice Assistant after their surfing session to store **sentiment** of their experience in Google Cloud, which can help the Google Voice Assistant to refine future responses.
