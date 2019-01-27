@@ -3,30 +3,42 @@
 ## <pre> Welcome to the ![s e a l e g s](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/logo.png) wiki! </pre>
 
 ## About Us
-We are a group of Geography graduate students here at UCSB!
+We are a group of Geograph-**hers** here at UCSB!
 
 ## Motivation
-To celebrate the beginning of the year, some of our friends wanted to get together to do a "polar bear swim." When we looked at available surfing applications, none of them made any comment about the level of bacteria in the water. The one surfer friend was especially concerned, wanting to do dawn patrol but worried about the recent rains and runoff.
+To celebrate the new year, some of our friends wanted to get together to do a "polar bear swim." When we looked at available surfing applications, none of them made any comment about the level of bacteria in the water. The one surfer friend was especially concerned, wanting to do dawn patrol but worried about the recent rains, runoff, and bacteria levels in the water.
 
 ## Idea
-This application addresses the concern of **safe beach activity** by combining bacteria data with typical surf spot conditions such as wave height, wave direction, wave period, and sea surface temperature.
+This application addresses the concern of **safe beach and surf activity** by combining bacteria data with typical surf spot conditions such as wave height, wave direction, wave period, and sea surface temperature.
 
-## Data
+### Intended Users
+- Surfers of all levels, but especially beginners or women who are unfamiliar with local surfing culture
+- Beach goers
+
+### Data
 We used the following data sources for our application:
 - wave height, direction, period and sea surface temperature: [Coastal Data Information Program](https://cdip.ucsd.edu/m/documents/data_access.html)
 - water quality: [County of Santa Barbara](https://countyofsb.org/phd/oceanwatermonitoring/)
 
-
 ## Conceptual Architecture
+We combine both audio and visual information by using **Google Voice Assistant** and **Google Maps** on **Google Sites**, with storage on the **Google Cloud Platform**.
+
+### Workflow
+1. Real-time water conditions are pulled from an RSS feed and stored in Google Cloud. This data gets updated from the sources weekly.
+2. A user asks a surfing-related question to our Google Voice Assistant.
+3. The user can also **see** the results of their question using our [map](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10).
+4. A user can interact with the Google Voice Assistant after their surfing session to store "sentiment" in Google Cloud, which can help to refine future responses.
+
+
 | ![architecture](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/architecture.png) | 
 |:--:| 
-| *The conceptual framework for the application.* |
+| *The conceptual framework for our idea.* |
 
 
-## Map
+## Auxiliary Map
 
 [Live Site](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
 
 
-## Live Demo
+## Live Demo of Google Home Voice Assistant
 Time for the live demo!
