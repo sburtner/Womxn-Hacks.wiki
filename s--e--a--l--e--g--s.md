@@ -1,6 +1,6 @@
-**Team**: *The Sheographers*
-
 ## <pre> Welcome to the ![s e a l e g s](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/logo.png) wiki! </pre>
+
+**Team**: *The Sheographers*
 
 ## About Us
 We are a group of Geograph-**hers** here at UCSB!
