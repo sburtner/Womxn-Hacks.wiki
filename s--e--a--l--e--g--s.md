@@ -17,7 +17,8 @@ We used the following data sources for our application:
 - water quality: [County of Santa Barbara](https://countyofsb.org/phd/oceanwatermonitoring/)
 
 
-## Architecture (Proof of Concept)
+## Conceptual Architecture
+
 
 
 ## Map
