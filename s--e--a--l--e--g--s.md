@@ -47,4 +47,4 @@ We combine both audio and visual information by using **Google Voice Assistant**
 
 
 ## Live Demo of Google Home Voice Assistant
-Time for the live demo!
+Time for the **live demo**!
