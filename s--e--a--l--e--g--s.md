@@ -1,6 +1,6 @@
 **Team**: *The Sheographers*
 
-## <pre> Welcome to the ![s e a l e g s](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/logo.png) </pre>
+## <pre> Welcome to the ![s e a l e g s](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/logo.png) wiki </pre>
 
 ## About Us
 We are a group of Geography graduate students here at UCSB!
