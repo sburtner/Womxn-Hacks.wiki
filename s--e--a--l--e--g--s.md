@@ -33,7 +33,7 @@ We used the following data sources for our application:
 
 ## Conceptual Architecture
 
-We combine both audio and visual information by using **Google Voice Assistant** and **Google Maps** on **Google Sites**, with storage on the **Google Cloud Platform**.
+We combine both audio and visual information by using the **Google Home Mini**, **Google Voice Assistant**, **Google Maps** on **Google Sites**, and storage on the **Google Cloud Platform**.
 
 ### Intended Workflow
 
@@ -67,5 +67,5 @@ To get the conversation started, type "Hi **sealegs**!" Example questions includ
 > Is it safe to swim at Campus Point today?
 
 
-## Live Demo of Google Home Voice Assistant
+## Live Demo of Google Voice Assistant
 Time for the **live demo**!
