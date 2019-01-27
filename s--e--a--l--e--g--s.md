@@ -41,7 +41,9 @@ We combine both audio and visual information by using **Google Voice Assistant**
 | *The conceptual framework for our idea.* |
 
 
-## Auxiliary Map
+## Visualization
+
+[Live Map](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
 
 [Live Site](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
 
