@@ -12,7 +12,9 @@ We are a group of Geograph-**hers** here at UCSB!
 
 To celebrate the new year, some of our friends wanted to get together to do a "polar bear swim." When we looked at available surfing applications, none of them made any comment about the level of bacteria in the water. One surfer friend was especially concerned, wanting to do dawn patrol but worried about the recent rains, runoff, and bacteria levels in the water.
 
-**Safety** of surfers based on skill level has been an increasing concern for emergency personnel. Two weeks ago, [five surfers](https://www.edhat.com/news/high-surf-causes-five-ocean-rescues-off-goleta) had to be rescued from local beaches after turbulent conditions made ocean departure difficult. 
+**Safety** of surfers based on skill level has been an increasing concern for emergency personnel. Two weeks ago, [five surfers](https://www.edhat.com/news/high-surf-causes-five-ocean-rescues-off-goleta) had to be rescued from local beaches after turbulent conditions made ocean departure difficult.
+
+**Tags**: *Local*, *Adventure*, *Health & Fitness*, *Education*
 
 
 ## Idea
