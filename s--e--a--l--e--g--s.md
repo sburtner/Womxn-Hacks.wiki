@@ -32,7 +32,7 @@ We used the following data sources for our application:
 - water quality: [County of Santa Barbara](https://countyofsb.org/phd/oceanwatermonitoring/)
 - forecast for wind, rain, tide and swell: [NOAA Wavewatch III](http://polar.ncep.noaa.gov/waves/download.shtml?)
 
-## Conceptual Architecture
+## Conceptual Framework
 
 We combine both audio and visual information by using the **Google Home Mini**, **Google Voice Assistant**, **Google Maps** on **Google Sites**, and storage on the **Google Cloud Platform**.
 
