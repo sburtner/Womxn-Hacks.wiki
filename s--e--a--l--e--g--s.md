@@ -14,7 +14,7 @@ To celebrate the new year, some of our friends wanted to get together to do a "p
 
 **Safety** of surfers based on skill level has been an increasing concern for emergency personnel. Two weeks ago, [five surfers](https://www.edhat.com/news/high-surf-causes-five-ocean-rescues-off-goleta) had to be rescued from local beaches after turbulent conditions made ocean departure difficult.
 
-**Tags**: *Local*, *Adventure*, *Health & Fitness*, *Education*
+**Tags**: *Local*, *Adventure*, *Health & Fitness*, *Safety*
 
 
 ## Idea
