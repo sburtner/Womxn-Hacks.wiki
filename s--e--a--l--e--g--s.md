@@ -8,32 +8,38 @@ We are a group of Geograph-**hers** here at UCSB!
 
 
 ## Motivation
+
 To celebrate the new year, some of our friends wanted to get together to do a "polar bear swim." When we looked at available surfing applications, none of them made any comment about the level of bacteria in the water. The one surfer friend was especially concerned, wanting to do dawn patrol but worried about the recent rains, runoff, and bacteria levels in the water.
 
 **Safety** of surfers based on skill level has been an increasing concern for emergency personnel. Two weeks ago, [five surfers](https://www.edhat.com/news/high-surf-causes-five-ocean-rescues-off-goleta) had to be rescued from local beaches after turbulent conditions made ocean departure difficult. 
 
 
 ## Idea
-This application addresses the concern of **safe beach and surf activity** by combining bacteria data with typical surf spot conditions such as wave height, wave direction, wave period, and sea surface temperature. It can help users figure out which beaches are good to surf at based on current conditions and the user's skill level.
+
+This application addresses the concern of **safe beach and surf activity** by combining bacteria data with typical surf spot conditions such as wave height, wave direction, wave period, and sea surface temperature. It can help users figure out which beaches to go to based on their skill level.
 
 ### Intended Users
+
 - Surfers of all levels
 - Beginner surfers who are unfamiliar with local surfing culture (especially women--it's a male-dominated sport!)
 - Beach goers
 
 ### Data
+
 We used the following data sources for our application:
 - wave height, direction, period and sea surface temperature: [Coastal Data Information Program](https://cdip.ucsd.edu/m/documents/data_access.html)
 - water quality: [County of Santa Barbara](https://countyofsb.org/phd/oceanwatermonitoring/)
 
 ## Conceptual Architecture
+
 We combine both audio and visual information by using **Google Voice Assistant** and **Google Maps** on **Google Sites**, with storage on the **Google Cloud Platform**.
 
-### Workflow
+### Intended Workflow
+
 1. Real-time water conditions are pulled from an RSS feed and stored in Google Cloud. This data gets updated from the sources weekly.
 2. A user asks a surfing-related question to our Google Voice Assistant.
 3. The user can also **see** the results of their question using our [map](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10).
-4. A user can interact with the Google Voice Assistant after their surfing session to store "sentiment" in Google Cloud, which can help to refine future responses.
+4. A user can interact with the Google Voice Assistant after their surfing session to store **sentiment** of their experience in Google Cloud, which can help the Google Voice Assistant to refine future responses.
 
 
 | ![architecture](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/architecture.png) | 
@@ -41,11 +47,13 @@ We combine both audio and visual information by using **Google Voice Assistant**
 | *The conceptual framework for our idea.* |
 
 
-## Visualization
+## Visualization & Additional Chat Bot
 
 [Live Map](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
 
 [Live Site](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
+
+[Chat Bot]()
 
 
 ## Live Demo of Google Home Voice Assistant
