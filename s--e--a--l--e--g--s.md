@@ -1,6 +1,6 @@
 **Team**: *The Sheographers*
 
-Welcome to the **s e a l e g s** wiki!
+## <pre> Welcome to the ![s e a l e g s](http://url/to/img.png) </pre>
 
 ## About Us
 We are a group of Geography graduate students here at UCSB!
