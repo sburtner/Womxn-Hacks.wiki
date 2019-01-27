@@ -6,14 +6,19 @@
 ## About Us
 We are a group of Geograph-**hers** here at UCSB!
 
+
 ## Motivation
 To celebrate the new year, some of our friends wanted to get together to do a "polar bear swim." When we looked at available surfing applications, none of them made any comment about the level of bacteria in the water. The one surfer friend was especially concerned, wanting to do dawn patrol but worried about the recent rains, runoff, and bacteria levels in the water.
 
+**Safety** of surfers based on skill level has been an increasing concern for emergency personnel. Two weeks ago, [five surfers](https://www.edhat.com/news/high-surf-causes-five-ocean-rescues-off-goleta) had to be rescued from local beaches after turbulent conditions made ocean departure difficult. 
+
+
 ## Idea
-This application addresses the concern of **safe beach and surf activity** by combining bacteria data with typical surf spot conditions such as wave height, wave direction, wave period, and sea surface temperature.
+This application addresses the concern of **safe beach and surf activity** by combining bacteria data with typical surf spot conditions such as wave height, wave direction, wave period, and sea surface temperature. It can help users figure out which beaches are good to surf at based on current conditions and the user's skill level.
 
 ### Intended Users
-- Surfers of all levels, but especially beginners or women who are unfamiliar with local surfing culture
+- Surfers of all levels
+- Beginner surfers who are unfamiliar with local surfing culture (especially women--it's a male-dominated sport!)
 - Beach goers
 
 ### Data
