@@ -69,4 +69,7 @@ To get the conversation started, type "Hi **sealegs**!" Example questions includ
 
 
 ## Live Demo of Google Voice Assistant
+
 Time for the **live demo**!
+
+![s e a l e g s](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/googlemini.png)
