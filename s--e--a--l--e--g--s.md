@@ -81,4 +81,4 @@ Time for the **live demo**!
 
 Video examples:
 
-[![demo1](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://youtu.be/6hqbm-UH5BU)
+[![Demo1](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/demo1.png)](https://youtu.be/6hqbm-UH5BU)
