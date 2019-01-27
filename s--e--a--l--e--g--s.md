@@ -55,11 +55,15 @@ We combine both audio and visual information by using **Google Voice Assistant**
 [Live Site](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
 
 [Chat Bot](https://bot.dialogflow.com/sealegs)
+
 To get the conversation started, type "Hi **sealegs**!" Example questions include:
 
 > What is the sea surface temperature at Goleta Beach?
+
 > What is the closest beach to me?
+
 > Based on my experience level, what beach is best for me?
+
 > Is it safe to swim at Campus Point today?
 
 
