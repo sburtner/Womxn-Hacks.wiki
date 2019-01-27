@@ -63,7 +63,7 @@ To get the conversation started, type "Hi **sealegs**!" Example questions includ
 
 > What is the closest beach to me?
 
-> Based on my experience level, what beach is best for me?
+> Based on my experience level, which beach is best for me?
 
 > Is it safe to swim at Campus Point today?
 
