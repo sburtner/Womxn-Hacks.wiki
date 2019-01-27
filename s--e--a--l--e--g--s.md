@@ -54,10 +54,13 @@ We combine both audio and visual information by using the **Google Home Mini**, 
 ## Visualization & Chat Bot
 
 [Live Map](https://tinyurl.com/thesealegs)
+![map](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/map.png)
 
 [Live Site](https://sites.google.com/view/sealegs/home)
+![site](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/site.png)
 
 [Chat Bot](https://bot.dialogflow.com/sealegs)
+![chat_bot](https://raw.githubusercontent.com/sburtner/Womxn-Hacks/master/images/chat_bot.png)
 
 To get the conversation started, type "Hi **sealegs**!" Example questions include:
 
