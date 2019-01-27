@@ -26,8 +26,6 @@ We used the following data sources for our application:
 ## Map
 
 [Live Site](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
-</iframe>
-</center>
 
 
 ## Live Demo
