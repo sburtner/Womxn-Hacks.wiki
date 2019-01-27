@@ -39,7 +39,7 @@ We combine both audio and visual information by using the **Google Home Mini**, 
 
 1. Real-time water conditions are pulled from an RSS feed and stored in Google Cloud. This data generally gets updated from the sources weekly.
 2. A user asks a surfing-related question to our Google Voice Assistant.
-3. The user can also **see** the results of their question using our [map](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10).
+3. The user can also **see** a visual representation of beach conditions using our [map](https://sites.google.com/view/sealegs/home).
 4. A user can interact with the Google Voice Assistant after their surfing session to store **sentiment** of their experience in Google Cloud, which can help the Google Voice Assistant to refine future responses.
 
 
@@ -50,9 +50,9 @@ We combine both audio and visual information by using the **Google Home Mini**, 
 
 ## Visualization & Chat Bot
 
-[Live Map](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
+[Live Map](https://tinyurl.com/thesealegs)
 
-[Live Site](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
+[Live Site](https://sites.google.com/view/sealegs/home)
 
 [Chat Bot](https://bot.dialogflow.com/sealegs)
 
