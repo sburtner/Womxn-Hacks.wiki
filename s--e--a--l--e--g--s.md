@@ -1,8 +1,3 @@
----
-layout: post
-title: 'Shit Creek (Blog Post #1)'
----
-
 **Team**: *The Sheographers*
 
 Welcome to the **s e a l e g s** wiki!
@@ -28,11 +23,9 @@ We used the following data sources for our application:
 | *The conceptual framework for the application.* |
 
 
-
 ## Map
 
-<center>
-<iframe width="600" height="450" src="https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen>
+[Live Site](https://www.google.com/maps/d/u/0/embed?mid=1kgLl27-pSO9xUAgM-bUurnDMLQEFqdyj&ll=34.67685850590946%2C-120.06610850000004&z=10)
 </iframe>
 </center>
 
