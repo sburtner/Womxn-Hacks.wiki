@@ -6,7 +6,7 @@
 ## About Us
 We are a group of Geograph-**hers** here at UCSB!
 
-*Why* **sealegs** *? When you're new at something, you often don't have your "sea legs". We hope that this tool aids new surfers in getting their sea legs.*
+*Why* **sealegs?** *When you're new at something, you often don't have your "sea legs". We hope that this tool aids new surfers in getting their sea legs.*
 
 ## Motivation
 
