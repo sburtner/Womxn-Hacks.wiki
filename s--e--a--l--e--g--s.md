@@ -1,3 +1,8 @@
+---
+layout: post
+title: 'Shit Creek (Blog Post #1)'
+---
+
 **Team**: *The Sheographers*
 
 Welcome to the **s e a l e g s** wiki!
